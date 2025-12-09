@@ -165,9 +165,9 @@ const ChatInterface: React.FC = () => {
                 console.error("Error sending lead to CRM:", error);
             }
         }
-        // Redirect to demo page
+        // Redirect to external demo page
         const utmParams = 'utm_source=profit_advisor_app&utm_medium=web_app&utm_campaign=profit_recovery_report';
-        router.push(`/book-demo?email=${encodeURIComponent(inputData.email || '')}&${utmParams}`);
+        window.location.href = `https://applova.io/request-demo?email=${encodeURIComponent(inputData.email || '')}&${utmParams}`;
     };
 
     const renderMessageText = (text: string) => {
